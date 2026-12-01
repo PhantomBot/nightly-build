@@ -2,6 +2,7 @@
 
 ###### This file serves as a record of all of the nightly builds that are performed and provides the time the build occurred as well as the Git Repository version.
 -------------------------------------------------------------------------------------------------------------
+###### Nightly Build at Dec 01 01:13:36 2026 (UTC+0000) (Repo: 53cf46c) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/1e944a6...53cf46c))
 ###### Nightly Build at Nov 29 20:02:05 2026 (UTC+0000) (Repo: 1e944a6) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/4115fba...1e944a6))
 ###### Nightly Build at Nov 28 19:39:33 2026 (UTC+0000) (Repo: 4115fba) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/f26a2bf...4115fba))
 ###### Nightly Build at Nov 25 21:08:40 2026 (UTC+0000) (Repo: f26a2bf) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/718e851...f26a2bf))
@@ -22,4 +23,3 @@
 ###### Nightly Build at Oct 26 18:22:46 2026 (UTC+0000) (Repo: 14466e4) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/ab77fbc...14466e4))
 ###### Nightly Build at Oct 24 15:29:03 2026 (UTC+0000) (Repo: ab77fbc) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/d8539d7...ab77fbc))
 ###### Nightly Build at Oct 12 21:01:04 2026 (UTC+0000) (Repo: d8539d7) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/90f01c4...d8539d7))
-###### Nightly Build at Oct 11 17:26:07 2026 (UTC+0000) (Repo: 90f01c4) ([View Changes](https://github.com/PhantomBot/PhantomBot/compare/5b747d0...90f01c4))
